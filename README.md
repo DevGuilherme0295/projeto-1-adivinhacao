@@ -76,18 +76,6 @@ n
 Você encerrou o jogo.
 ```
 
-## ⚠️ Limitações conhecidas
-
-- A entrada não é validada: digitar algo que não seja um número (por exemplo, uma letra ou deixar em branco) faz o programa encerrar com erro. Uma melhoria possível é usar `int.TryParse` no lugar de `int.Parse`.
-- Na pergunta "Jogar novamente", qualquer resposta diferente de `n` continua o jogo.
-
-## 💡 Ideias de melhorias
-
-- Validar as entradas do usuário com `int.TryParse`
-- Extrair a lógica repetida de cada nível para um único método, recebendo o intervalo como parâmetro
-- Avisar quando o palpite estiver fora do intervalo do nível
-- Guardar um placar com o melhor desempenho de cada nível
-
 ## 🛠️ Tecnologias
 
 - C#
